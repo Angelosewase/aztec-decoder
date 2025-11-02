@@ -8,6 +8,8 @@ import base64
 import matplotlib.pyplot as plt
 from pyztec.aztec import AztecBarcodeCompact
 
+import utils.transport
+import utils.session
 COMPACT_AZTEC_CODE = None
 
 def draw_square(arr, ring):
